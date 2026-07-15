@@ -1,0 +1,14 @@
+﻿backend.zip
+node_modules/
+__pycache__/
+venv/
+.env
+backend/data/face_embeddings.json
+*.pyc
+*.aux
+*.log
+*.lof
+*.lot
+*.out
+*.toc
+*.synctex.gz

@@ -1,0 +1,2584 @@
+[
+  {
+    "nom": "TADWEIR",
+    "text": "TADWEIR Maroc est une startup de la CleanTech spécialisée dans le tri sélectif, la collecte et le recyclage des déchets solides pour les...",
+    "entities": []
+  },
+  {
+    "nom": "Hoojan",
+    "text": "Découvrez Hoojan, la marketplace leader en RetailTech au Maroc. Achetez des vêtements de sport, sneakers et cosmétiques 100%...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        43,
+        53,
+        "SECTEUR_MENTION"
+      ],
+      [
+        57,
+        62,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Intervalia RH",
+    "text": "Intervalia RH modernise les ressources humaines des PME au Maroc avec Valia RH : une solution SaaS intelligente alliant gestion...",
+    "entities": [
+      [
+        0,
+        13,
+        "ORG"
+      ],
+      [
+        59,
+        64,
+        "LIEU"
+      ],
+      [
+        94,
+        98,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Bravi",
+    "text": "Découvrez Bravi, la startup IA (YC F25) qui automatise la gestion des appels, la qualification des leads et la création de devis pour...",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ],
+      [
+        28,
+        30,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Overshoot",
+    "text": "Découvrez Overshoot, la startup de Y Combinator qui propulse l'IA visuelle en temps réel grâce à une API d'inférence vidéo de moins de...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        63,
+        65,
+        "TECH"
+      ],
+      [
+        101,
+        104,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Hsabiti",
+    "text": "Boostez les performances de votre entreprise avec Hsabati, le logiciel Cloud de facturation, CRM et trésorerie leader pour les TPE...",
+    "entities": [
+      [
+        71,
+        76,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Wealor",
+    "text": "Découvrez Wealor (YC P26), la plateforme d'intelligence artificielle qui automatise les opérations complexes des gestionnaires de...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        43,
+        68,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "WisaPay",
+    "text": "Découvrez WisaPay, la FinTech marocaine qui révolutionne le paiement avec son infrastructure Buy Now Pay Later (BNPL). Optimisez vos...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        22,
+        29,
+        "SECTEUR_MENTION"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Rais’EAU",
+    "text": "Découvrez Rais'EAU, startup marocaine innovante spécialisée dans le recyclage de l'eau et la distillation solaire pour répondre...",
+    "entities": [
+      [
+        28,
+        37,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Kenz Chase",
+    "text": "Explorez le Maroc autrement avec Kenz Chase, l'application mobile qui fusionne tourisme, réalité augmentée et jeux de piste interactifs...",
+    "entities": [
+      [
+        12,
+        17,
+        "LIEU"
+      ],
+      [
+        33,
+        43,
+        "ORG"
+      ],
+      [
+        47,
+        65,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Aimer App",
+    "text": "Découvrez Aimer App, la startup marocaine innovante fondée par Ghizlane Dehbi qui transforme l'art d'offrir grâce à une application de...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        32,
+        41,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Courtee",
+    "text": "Découvrez Courtee, la fintech marocaine propulsée par l'IA qui compare et optimise vos demandes de crédit immobilier, auto et...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        22,
+        29,
+        "SECTEUR_MENTION"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ],
+      [
+        56,
+        58,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Corposup",
+    "text": "Corposup est la marketplace B2B marocaine qui révolutionne l'approvisionnement industriel en connectant directement les entreprises aux...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        32,
+        41,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Companioncare",
+    "text": "Découvrez CompanionCare, la startup SaaS qui allie intelligence artificielle et coaching humain pour analyser vos données RH, anticiper...",
+    "entities": [
+      [
+        10,
+        23,
+        "ORG"
+      ],
+      [
+        36,
+        40,
+        "TECH"
+      ],
+      [
+        51,
+        76,
+        "TECH"
+      ],
+      [
+        114,
+        121,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Colya",
+    "text": "Découvrez COLYA, la plateforme logistique peer-to-peer marocaine qui réinvente la livraison du dernier kilomètre grâce à l’économie...",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ],
+      [
+        55,
+        64,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Colisbri",
+    "text": "Découvrez Colisbri, l'application de crowdshipping qui connecte voyageurs et expéditeurs pour envoyer vos colis rapidement et à moindre...",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        113,
+        116,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Codecy",
+    "text": "Découvrez Codecy, startup marocaine spécialisée dans le développement de solutions logicielles sur mesure, d'applications web et mobiles...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        26,
+        35,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Drahmi",
+    "text": "Découvrez Drahmi, la plateforme FinTech innovante dédiée à l'analyse et au suivi de portefeuilles pour la Bourse de Casablanca (MASI).",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        32,
+        39,
+        "SECTEUR_MENTION"
+      ],
+      [
+        116,
+        126,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Distripha",
+    "text": "Distripha est une startup HealthTech et SaaS B2B marocaine qui optimise la gestion des stocks et des achats des pharmacies grâce à...",
+    "entities": [
+      [
+        0,
+        9,
+        "ORG"
+      ],
+      [
+        26,
+        36,
+        "SECTEUR_MENTION"
+      ],
+      [
+        40,
+        44,
+        "TECH"
+      ],
+      [
+        49,
+        58,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Dino",
+    "text": "Dino est l'insurtech marocaine qui simplifie vos assurances. Centralisez vos contrats, analysez vos garanties par IA et maîtrisez votre...",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        21,
+        30,
+        "LIEU"
+      ],
+      [
+        114,
+        116,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Digrow",
+    "text": "Découvrez DiGrow, la startup marocaine qui booste la performance des entreprises grâce à sa plateforme IA d'automatisation des workflows...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        29,
+        38,
+        "LIEU"
+      ],
+      [
+        103,
+        105,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "DIGITGROW",
+    "text": "Découvrez DigitGrow, le partenaire digital qui automatise vos processus métiers et intègre l'intelligence artificielle pour propulser...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        93,
+        118,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Digifab",
+    "text": "DIGIFAB optimise la transformation digitale des PME au Maroc grâce à l'IA et sa solution MyWiseDocs d'automatisation des réponses aux...",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ],
+      [
+        55,
+        60,
+        "LIEU"
+      ],
+      [
+        71,
+        73,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Insight Solutions",
+    "text": "Découvrez Insight Solutions, startup marocaine pionnière en IoT et IA, spécialisée dans la gestion intelligente des villes et...",
+    "entities": [
+      [
+        10,
+        27,
+        "ORG"
+      ],
+      [
+        37,
+        46,
+        "LIEU"
+      ],
+      [
+        60,
+        63,
+        "TECH"
+      ],
+      [
+        67,
+        69,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Claris",
+    "text": "Claris est une plateforme SaaS marocaine tout-en-un qui automatise intelligemment la facturation, le suivi de trésorerie et la gestion...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        26,
+        30,
+        "TECH"
+      ],
+      [
+        31,
+        40,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Chedmed",
+    "text": "Découvrez Chedmed, la nouvelle application marocaine de vente et d'achat entre particuliers. Vendez vos produits de seconde main...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        43,
+        52,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "CARTWAY",
+    "text": "Découvrez Cartway, la solution SaaS marocaine à abonnement fixe qui digitalise les menus, commandes et paiements des restaurants sans...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        31,
+        35,
+        "TECH"
+      ],
+      [
+        36,
+        45,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "CADDYNE",
+    "text": "Découvrez CADDYNE, la startup marocaine qui transforme les chariots de supermarché en plateformes de Retail Media intelligentes et...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ],
+      [
+        63,
+        66,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Bztamy",
+    "text": "Découvrez BzTamy, la fintech marocaine qui réinvente la gestion du cash par IA vocale en Darija et OCR. Suivez vos dépenses, économisez et...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        21,
+        28,
+        "SECTEUR_MENTION"
+      ],
+      [
+        29,
+        38,
+        "LIEU"
+      ],
+      [
+        76,
+        78,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Brainfast",
+    "text": "Brainfast est une plateforme marocaine de micro-SaaS qui déploie des agents IA autonomes pour automatiser le support client...",
+    "entities": [
+      [
+        0,
+        9,
+        "ORG"
+      ],
+      [
+        29,
+        38,
+        "LIEU"
+      ],
+      [
+        48,
+        52,
+        "TECH"
+      ],
+      [
+        76,
+        78,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "BOVICLOUDS",
+    "text": "BoviClouds, startup AgriTech marocaine qui utilise l’IA et l’IoT pour optimiser l'élevage bovin et sécuriser la souveraineté alimentaire.",
+    "entities": [
+      [
+        0,
+        10,
+        "ORG"
+      ],
+      [
+        20,
+        28,
+        "SECTEUR_MENTION"
+      ],
+      [
+        29,
+        38,
+        "LIEU"
+      ],
+      [
+        53,
+        55,
+        "TECH"
+      ],
+      [
+        61,
+        64,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "BoxSpot",
+    "text": "Découvrez BoxSpot.ma, la startup PropTech marocaine basée à Tanger dédiée au stockage urbain intelligent et flexible pour particuliers et...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        33,
+        41,
+        "SECTEUR_MENTION"
+      ],
+      [
+        42,
+        51,
+        "LIEU"
+      ],
+      [
+        60,
+        66,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Benbar Ingénierie et Conseil",
+    "text": "Découvrez Benbar Ingénierie et Conseil, startup marocaine spécialisée en ingénierie web, conseil digital et intégration de solutions ERP...",
+    "entities": [
+      [
+        10,
+        38,
+        "ORG"
+      ],
+      [
+        48,
+        57,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "BOLD",
+    "text": "Découvrez BOLD, la startup BeautyTech marocaine fondée par Laila Bazzi. Une expérience phygitale unique alliant marketplace e-commerce...",
+    "entities": [
+      [
+        10,
+        14,
+        "ORG"
+      ],
+      [
+        38,
+        47,
+        "LIEU"
+      ],
+      [
+        124,
+        134,
+        "SECTEUR_MENTION"
+      ]
+    ]
+  },
+  {
+    "nom": "Autohouse",
+    "text": "Découvrez AutoHouse, la marketplace automobile marocaine cofondée par Youssef Rkaissi. Achetez, vendez et estimez la cote de votre voiture...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        47,
+        56,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Al khadim",
+    "text": "AlKhadim est un ERP marocain tout-en-un pour PME, centralisant gestion commerciale, RH, comptabilité et opérations en temps réel...",
+    "entities": [
+      [
+        20,
+        28,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Ark-x group",
+    "text": "Ark-x est l'opérateur clé de Jobintech et de la stratégie Maroc Digital 2030. Nous formons, certifions et connectons à grande échelle...",
+    "entities": [
+      [
+        58,
+        63,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "ARchain",
+    "text": "Découvrez ARchain, la startup marocaine labellisée Jeune Entreprise Innovante qui sécurise et authentifie vos documents numériques grâce...",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Davis AI",
+    "text": "Davis AI, startup PropTech fondée par Mehdi Rais et Amine Chraibi, utilise l'IA pour accélérer le développement immobilier et le design arc...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        18,
+        26,
+        "SECTEUR_MENTION"
+      ],
+      [
+        77,
+        79,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "BMTA&C",
+    "text": "BMTA&C Energy révolutionne la réfrigération en Afrique avec une technologie deep-tech propre, abordable et décarbonée pour l'agricultur...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        47,
+        54,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Alif Invest S.A",
+    "text": "Découvrez Alif Invest S.A., plateforme marocaine agréée de crowdfunding. Investissez dans des PME à fort potentiel via Alif Crowd et soute...",
+    "entities": [
+      [
+        10,
+        25,
+        "ORG"
+      ],
+      [
+        39,
+        48,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "ATLASLOOP",
+    "text": "Plateforme marocaine d'économie circulaire utilisant l'IA pour connecter les industries et transformer les déchets en ressources valor...",
+    "entities": [
+      [
+        11,
+        20,
+        "LIEU"
+      ],
+      [
+        55,
+        57,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "BinAiTech",
+    "text": "BinAiTech révolutionne la logistique de construction grâce à l'IA, optimisant le mouvement des matériaux sur les chantiers pour une effi...",
+    "entities": [
+      [
+        0,
+        9,
+        "ORG"
+      ],
+      [
+        63,
+        65,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "BidTender",
+    "text": "BidTender automatise vos réponses aux appels d'offres grâce à l'IA. Sourcing intelligent, analyse de cahier des charges et génération...",
+    "entities": [
+      [
+        0,
+        9,
+        "ORG"
+      ],
+      [
+        64,
+        66,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Baya Saver",
+    "text": "Baya Saver, l'application antigaspi au Maroc pour sauver les invendus alimentaires, faire des économies et agir pour la planète...",
+    "entities": [
+      [
+        0,
+        10,
+        "ORG"
+      ],
+      [
+        39,
+        44,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Bassidi et Nana",
+    "text": "Bassidi et Nana, startup marocaine innovante dédiée à la transmission du patrimoine culturel via des produits éducatifs et interactifs...",
+    "entities": [
+      [
+        0,
+        15,
+        "ORG"
+      ],
+      [
+        25,
+        34,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Aress",
+    "text": "Aress, la marketplace IA leader au Maroc pour le closing-as-a-service. Connectez-vous à des agents commerciaux experts payés à la perform...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        22,
+        24,
+        "TECH"
+      ],
+      [
+        35,
+        40,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "ALFIA",
+    "text": "ALFIA, startup studio leader en région MENA, spécialisé dans l'incubation technologique, le développement de solutions numériques...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Alina",
+    "text": "Alina, système POS intelligent et gestion cloud pour PME au Maroc. Simplifiez vos ventes, gérez vos stocks en temps réel et boostez votre croissance.",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        42,
+        47,
+        "TECH"
+      ],
+      [
+        60,
+        65,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Afdal",
+    "text": "Afdal révolutionne le crédit immobilier avec une IA agentique unique au monde. Simulation, analyse documentaire et pré-approbation bancair...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        49,
+        61,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "ActaDiag (by e-acta)",
+    "text": "ActaDiag par e-acta, IA agronomique pour le diagnostic instantané des maladies et conseil vocal en Darija. L'innovation AgTech marocaine...",
+    "entities": [
+      [
+        21,
+        23,
+        "TECH"
+      ],
+      [
+        127,
+        136,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Abtal Quest",
+    "text": "Abtal Quest, la startup marocaine qui transforme l'éducation en aventure. Découvrez un univers ludo-éducatif sécurisé mêlant défis virtue...",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ],
+      [
+        24,
+        33,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "1Confirmed",
+    "text": "Découvrez 1Confirmed, la plateforme d'IA qui transforme votre WhatsApp en machine de vente. Automatisez vos leads, qualifiez vos prospects...",
+    "entities": [
+      [
+        10,
+        20,
+        "ORG"
+      ],
+      [
+        38,
+        40,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Talent Acceleration Platform TAP",
+    "text": "TAP AI révolutionne le recrutement avec l'intelligence artificielle. Transformez vos processus d'embauche et identifiez les meilleurs tale...",
+    "entities": [
+      [
+        42,
+        67,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "LinkoJob",
+    "text": "LinkoJob, la plateforme ATS & CRM dopée à l'IA. Automatisez le scoring des CV, sécurisez vos entretiens et transformez votre base de donn...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        44,
+        46,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Invirtus",
+    "text": "Invirtus, plateforme RH par IA pour un recrutement sans biais basé sur l'analyse vidéo et l'évaluation des compétences...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        28,
+        30,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Main Gate Wellbeing",
+    "text": "Main Gate Wellbeing (MGW), plateforme WellTech/HRTech à Casablanca dédiée à la performance durable et au bien-être en entreprise...",
+    "entities": [
+      [
+        0,
+        19,
+        "ORG"
+      ],
+      [
+        56,
+        66,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Mr3bridge",
+    "text": "Découvrez Mr3bridge, la startup WorkTech marocaine qui révolutionne le recrutement. Une plateforme collaborative connectant entreprises...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        32,
+        40,
+        "SECTEUR_MENTION"
+      ],
+      [
+        41,
+        50,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "PGPR Technologies",
+    "text": "PGPR Technologies transforme les déchets industriels en biosolutions agricoles. Découvrez une startup marocaine innovante boostant la pro...",
+    "entities": [
+      [
+        0,
+        17,
+        "ORG"
+      ],
+      [
+        102,
+        111,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "TikiData",
+    "text": "TikiData, startup marocaine leader en data science pour le football, optimisant les performances et stratégies sportives grâce à l'analyse...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        18,
+        27,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "IZIproteine",
+    "text": "IZIproteine valorise les biodéchets par la bioconversion d'insectes pour produire des protéines animales durables et des engrais organiqu...",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "MindBridge-Edtech",
+    "text": "MindBridge-Edtech accompagne la reconversion professionnelle au Maroc via des parcours hybrides innovants axés sur les Soft Skills, l'agili...",
+    "entities": [
+      [
+        0,
+        17,
+        "ORG"
+      ],
+      [
+        64,
+        69,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Cashclick.ma",
+    "text": "Cashclick.ma, dirigée par Ismail Baibai, est la fintech marocaine de référence pour sécuriser vos transactions en ligne. Tiers de confiance...",
+    "entities": [
+      [
+        0,
+        12,
+        "ORG"
+      ],
+      [
+        48,
+        55,
+        "SECTEUR_MENTION"
+      ],
+      [
+        56,
+        65,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "AIVIS",
+    "text": "Découvrez AIVIS, la startup DeepTech qui révolutionne la logistique grâce à l'IA et la vision par ordinateur. Optimisez vos entrepôts avec...",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ],
+      [
+        78,
+        80,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Acridia",
+    "text": "Acridia, startup AgriTech marocaine, produit des protéines durables à base d’insectes, avec une approche innovante, halal et écologique...",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ],
+      [
+        17,
+        25,
+        "SECTEUR_MENTION"
+      ],
+      [
+        26,
+        35,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "AEQO Technologies",
+    "text": "AEQO Technologies, startup marocaine, développe des solutions digitales innovantes (software, cloud, UX) pour accompagner la transformation...",
+    "entities": [
+      [
+        0,
+        17,
+        "ORG"
+      ],
+      [
+        27,
+        36,
+        "LIEU"
+      ],
+      [
+        94,
+        99,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Charikaty.com",
+    "text": "Charikaty.com est une startup LegalTech basée à Casablanca qui digitalise la création et la gestion d’entreprises au Maroc...",
+    "entities": [
+      [
+        0,
+        13,
+        "ORG"
+      ],
+      [
+        30,
+        39,
+        "SECTEUR_MENTION"
+      ],
+      [
+        48,
+        58,
+        "LIEU"
+      ],
+      [
+        117,
+        122,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "GoSwap Morocco",
+    "text": "Découvrez GoSwap Morocco : la solution révolutionnaire d'échange de batteries (swap) pour scooters électriques au Maroc...",
+    "entities": [
+      [
+        10,
+        24,
+        "ORG"
+      ],
+      [
+        114,
+        119,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Shifti",
+    "text": "Découvrez Shifti, la plateforme marocaine leader pour le recrutement temporaire. Connectez votre entreprise avec des talents...",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        32,
+        41,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "JBUJB",
+    "text": "JBUJB est une plateforme digitale marocaine connectant utilisateurs et commerces locaux, permettant de découvrir restaurants et services...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        34,
+        43,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Yakeey",
+    "text": "Yakeey, la 1ère marketplace immobilière hybride au Maroc. Achetez, vendez ou louez en toute confiance avec notre technologie de pointe...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        51,
+        56,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "PaidHR",
+    "text": "PaidHR digitalise la gestion RH et la paie, simplifiant les processus pour PME et startups grâce à l’automatisation, la conformité régl...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Wave",
+    "text": "Wave est une fintech africaine offrant mobile money abordable, transparent et inclusif, permettant particuliers et commerçants d’envoyer...",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        13,
+        20,
+        "SECTEUR_MENTION"
+      ],
+      [
+        21,
+        30,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Kuda",
+    "text": "Kuda, transforme la finance en Afrique avec une néobanque 100 % digitale, services gratuits et solutions pour particuliers et PME, en pleine expansion continentale et internationale.",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        31,
+        38,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Zone",
+    "text": "Zone révolutionne les paiements en Afrique avec une blockchain Layer-1, offrant fiabilité, rapidité et solutions décentralisées...",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        35,
+        42,
+        "LIEU"
+      ],
+      [
+        52,
+        62,
+        "TECH"
+      ],
+      [
+        92,
+        95,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Carbin Africa",
+    "text": "Carbin Africa digitalise le marché automobile africain, facilitant ventes, financement et transparence grâce à une plateforme innovante...",
+    "entities": [
+      [
+        0,
+        13,
+        "ORG"
+      ],
+      [
+        46,
+        54,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Lengo AI",
+    "text": "Lengo AI est une startup africaine qui utilise l’intelligence artificielle pour collecter et analyser des données du commerce informel...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        25,
+        34,
+        "LIEU"
+      ],
+      [
+        49,
+        74,
+        "TECH"
+      ],
+      [
+        106,
+        113,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Moove",
+    "text": "Moove, fintech africaine fondée en 2019, démocratise l’accès aux véhicules pour entrepreneurs de mobilité, combinant financement...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        7,
+        14,
+        "SECTEUR_MENTION"
+      ],
+      [
+        15,
+        24,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "GO212",
+    "text": "GO212, super app marocaine dirigée par Omar Mennani, centralise transport, livraison, shopping, paiement et services quotidiens...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        17,
+        26,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Kenzup",
+    "text": "Kenz’up est une startup fintech marocaine spécialisée dans la fidélisation digitale et le paiement mobile, proposant cashback, wallet...",
+    "entities": [
+      [
+        24,
+        31,
+        "SECTEUR_MENTION"
+      ],
+      [
+        32,
+        41,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Ozow",
+    "text": "Ozow, fintech sud-africaine, démocratise les paiements numériques instantanés et sécurisés pour les particuliers et PME en Afrique austr...",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        6,
+        13,
+        "SECTEUR_MENTION"
+      ],
+      [
+        18,
+        27,
+        "LIEU"
+      ],
+      [
+        123,
+        130,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Paystack",
+    "text": "Paystack construit une infrastructure de paiement moderne pour l’Afrique, permettant aux entreprises d’accepter des paiements...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        65,
+        72,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Zazu",
+    "text": "Zazu transforme la finance des PME africaines avec une plateforme intégrée, simplifiant banque, dépenses et conformité, tout en facilitant...",
+    "entities": [
+      [
+        0,
+        4,
+        "ORG"
+      ],
+      [
+        35,
+        45,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Cloudax",
+    "text": "Cloudax : startup britannique d’IA optimisant les centres d’appel et les communications B2B grâce à l’automatisation intelligente...",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ],
+      [
+        32,
+        34,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "ToumAI",
+    "text": "ToumAI : startup marocaine d’IA vocale optimisant l’expérience client et l’analyse des interactions multilingues...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        17,
+        26,
+        "LIEU"
+      ],
+      [
+        29,
+        31,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "INSPAIRX COMPANY",
+    "text": "INSPAIRX COMPANY, startup marocaine, propose formation digitale, coaching exécutif et initiatives d’innovation verte pour autonomiser...",
+    "entities": [
+      [
+        0,
+        16,
+        "ORG"
+      ],
+      [
+        26,
+        35,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Yoodli AI",
+    "text": "Yoodli propose un coaching en communication par IA, permettant de s’entraîner aux présentations et conversations difficiles avec feedback...",
+    "entities": [
+      [
+        48,
+        50,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Arva AI",
+    "text": "Arva AI automatise la conformité KYB/AML grâce à des agents autonomes, réduisant les faux positifs et accélérant les vérifications...",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Deviz",
+    "text": "Deviz, première app marocaine des taux de change en temps réel, permet de comparer, réserver et sécuriser l’achat de devises...",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        20,
+        29,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Nexa AI",
+    "text": "Nexa AI développe des solutions d’intelligence artificielle pour optimiser les processus métiers et accélérer la croissance des entreprises.",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ],
+      [
+        34,
+        59,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Startup : Mycotex",
+    "text": "Mycotex développe des matériaux biodégradables à base de mycélium, une innovation qui révolutionne la mode durable et l’industrie textile circulaire.",
+    "entities": []
+  },
+  {
+    "nom": "Talent Hackers",
+    "text": "Talent Hackers réinvente le recrutement technologique grâce à une approche communautaire et data-driven. Une HR Tech européenne qui valorise la recommandation et l’intelligence collective.",
+    "entities": [
+      [
+        0,
+        14,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Startup Growblocks",
+    "text": "Growblocks, aide les entreprises B2B à automatiser et piloter leur croissance grâce à la donnée et à l’analyse prédictive.",
+    "entities": [
+      [
+        103,
+        121,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Startup : Earkick",
+    "text": "Earkick, startup HealthTech utilise l’IA pour mesurer et améliorer la santé mentale en temps réel.",
+    "entities": [
+      [
+        17,
+        27,
+        "SECTEUR_MENTION"
+      ],
+      [
+        38,
+        40,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Zero One Creative",
+    "text": "Zero One Creative est une agence digitale innovante spécialisée dans le design, la production audiovisuelle et le branding stratégique.",
+    "entities": [
+      [
+        0,
+        17,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "GoRide Transfers",
+    "text": "GoRide Transfers, startup marocaine leader des transferts aéroportuaires privés, offre un service fiable, confortable et premium.",
+    "entities": [
+      [
+        0,
+        16,
+        "ORG"
+      ],
+      [
+        26,
+        35,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "ALQAMAR Space",
+    "text": "ALQAMAR Space est une startup marocaine innovante spécialisée dans les technologies de propulsion spatiale chimique et électrique/plasma.",
+    "entities": [
+      [
+        0,
+        13,
+        "ORG"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Azur Innovation Management",
+    "text": "Azur Innovation Management gère un fonds d’investissement innovant, soutient les startups marocaines en Seed et Série A, combinant financement, mentoring et accès à un réseau national et international.",
+    "entities": [
+      [
+        0,
+        26,
+        "ORG"
+      ],
+      [
+        90,
+        100,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Fanaka Technologies Limited",
+    "text": "Fanaka Technologies accompagne les micro, petites et moyennes entreprises en Afrique via une plateforme digitale d’inclusion financière, avec prêts éthiques, formation et assurance innovante.",
+    "entities": [
+      [
+        77,
+        84,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Datao",
+    "text": "Datao utilise l’IA pour automatiser la veille des appels d’offres publics au Maroc, aidant les entreprises à saisir rapidement les meilleures opportunités.",
+    "entities": [
+      [
+        0,
+        5,
+        "ORG"
+      ],
+      [
+        16,
+        18,
+        "TECH"
+      ],
+      [
+        77,
+        82,
+        "LIEU"
+      ],
+      [
+        117,
+        120,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Stooding",
+    "text": "Stooding est une solution EdTech innovante qui facilite l’orientation et les inscriptions scolaires en Afrique, avec un suivi personnalisé et une interface sécurisée.",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        26,
+        32,
+        "SECTEUR_MENTION"
+      ],
+      [
+        103,
+        110,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "NeuroClause",
+    "text": "NeuroClause, startup LegalTech basée à Marrakech, propose une plateforme IA pour automatiser la rédaction de contrats et documents juridiques à destination avocats, PME et équipes internes.",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ],
+      [
+        21,
+        30,
+        "SECTEUR_MENTION"
+      ],
+      [
+        39,
+        48,
+        "LIEU"
+      ],
+      [
+        73,
+        75,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Assisteo",
+    "text": "Assisteo AI développe des solutions IA pour le support client e-commerce au Maroc. Lauréate du programme U-Founders UM6P, start-up deep tech émergente.",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        36,
+        38,
+        "TECH"
+      ],
+      [
+        62,
+        72,
+        "SECTEUR_MENTION"
+      ],
+      [
+        76,
+        81,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Skoolino",
+    "text": "Découvrez Skoolino, la plateforme éducative marocaine qui révolutionne l'apprentissage avec l'intelligence artificielle.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        44,
+        53,
+        "LIEU"
+      ],
+      [
+        94,
+        119,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Suppliflex",
+    "text": "Découvrez la start-up Suppliflex, qui simplifie la supply chain des PME grâce à une solution numérique automatisée pour gérer stocks, expéditions et facturation.",
+    "entities": [
+      [
+        22,
+        32,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Nhancit",
+    "text": "Nhancit, cabinet à Casablanca, optimise la performance et la transformation des entreprises via Lean Six Sigma et BPM.",
+    "entities": [
+      [
+        0,
+        7,
+        "ORG"
+      ],
+      [
+        19,
+        29,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Mama Box",
+    "text": "Découvrez Mama Box, la startup marocaine qui accompagne les mamans avec des coffrets gratuits, Mama Bot et une communauté bienveillante 24h/7j.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        31,
+        40,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Cyber Sqool",
+    "text": "Découvrez la start-up Cyber Sqool, plateforme EdTech marocaine qui enseigne la cybersécurité aux enfants via des aventures interactives.",
+    "entities": [
+      [
+        22,
+        33,
+        "ORG"
+      ],
+      [
+        46,
+        52,
+        "SECTEUR_MENTION"
+      ],
+      [
+        53,
+        62,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Done.ma",
+    "text": "Découvrez la start-up Done.ma, startup innovante unifie la livraison de repas, les courses à domicile, l'envoi de cadeaux sur une seule plateforme mobile.",
+    "entities": [
+      [
+        22,
+        29,
+        "ORG"
+      ],
+      [
+        136,
+        153,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Zylio",
+    "text": "Découvrez Zylio, startup française qui transforme la gestion des achats grâce à une plateforme SaaS alimentée par l’IA.",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ],
+      [
+        95,
+        99,
+        "TECH"
+      ],
+      [
+        116,
+        118,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "PlanTint",
+    "text": "Plantint, start-up marocaine lauréate du Climate Launchpad 2025, développe des solutions cleantech innovantes et bénéficie d’un accompagne...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        19,
+        28,
+        "LIEU"
+      ],
+      [
+        89,
+        98,
+        "SECTEUR_MENTION"
+      ]
+    ]
+  },
+  {
+    "nom": "SteviSpoon",
+    "text": "SteviSpoon crée des cuillères comestibles et biodégradables, lauréate de ClimateLaunchpad Morocco. Une solution écologique et...",
+    "entities": [
+      [
+        0,
+        10,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Ticket.ma",
+    "text": "Découvrez Ticket.ma, la plateforme marocaine de billetterie en ligne pour réserver facilement vos billets de concerts, spectacles...",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        35,
+        44,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Nuitée",
+    "text": "Découvrez Nuitée, une plateforme fournissant des API et solutions technologiques pour le voyage, permettant de gérer la distribution hôtelière et de créer des applications de réservation personnalisées.",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        49,
+        52,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "LETA",
+    "text": "Troveur (by Leta), fondée par Grâce Londa, connecte voyageurs et acheteurs pour simplifier l’achat et la livraison de produits à...",
+    "entities": [
+      [
+        12,
+        16,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Filmia",
+    "text": "Filmia, startup marocaine basée à Casablanca, innove dans le secteur Entertainment MediaTech avec une plateforme digitale facilitant la mise..",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        16,
+        25,
+        "LIEU"
+      ],
+      [
+        34,
+        44,
+        "LIEU"
+      ],
+      [
+        83,
+        92,
+        "SECTEUR_MENTION"
+      ]
+    ]
+  },
+  {
+    "nom": "Games Space",
+    "text": "GAMES SPACE, dirigée par Abderrahmane Masmoudi, innove avec une plateforme cloud de distribution de jeux vidéo et rejoint le Founder...",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ],
+      [
+        75,
+        80,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "FUNDERLAND.AI",
+    "text": "Funderland.ai, start-up innovante en intelligence artificielle, optimise l’analyse des risques et le dealflow pour investisseurs en stru...",
+    "entities": [
+      [
+        0,
+        13,
+        "ORG"
+      ],
+      [
+        37,
+        62,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Hypeo Ai",
+    "text": "HYPEO AI, plateforme marocaine de marketing d’influence basée sur l’intelligence artificielle, simplifie la mise en relation entre marq...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        21,
+        30,
+        "LIEU"
+      ],
+      [
+        68,
+        93,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Richmedia",
+    "text": "Agence de Marketing Digital à Casablanca, RICHMEDIA propose des services sur mesure en création web, applications...",
+    "entities": [
+      [
+        30,
+        40,
+        "LIEU"
+      ],
+      [
+        42,
+        51,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "ZeroEntropy",
+    "text": "ZeroEntropy est une startup AI basée à San Francisco, spécialisée dans les infrastructures cloud pour l’intelligence artificielle générat...",
+    "entities": [
+      [
+        0,
+        11,
+        "ORG"
+      ],
+      [
+        39,
+        52,
+        "LIEU"
+      ],
+      [
+        91,
+        96,
+        "TECH"
+      ],
+      [
+        104,
+        129,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "ENTITLED",
+    "text": "ENTITLED est une startup marocaine Event Tech qui propose une plateforme B2B de gestion d’événements, intégrant réservation de ...",
+    "entities": [
+      [
+        0,
+        8,
+        "ORG"
+      ],
+      [
+        25,
+        34,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Veezen",
+    "text": "Veezen innove dans le bien-être en entreprise grâce à l’IA, les neurosciences et la réalité virtuelle, avec l’appui du programme inwi innov...",
+    "entities": [
+      [
+        0,
+        6,
+        "ORG"
+      ],
+      [
+        56,
+        58,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "SandToGreen",
+    "text": "Startup marocaine pionnière, Sand to Green régénère les terres arides grâce à l’agroforesterie et au dessalement solaire pour une agricultu...",
+    "entities": [
+      [
+        8,
+        17,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "MazadLink",
+    "text": "Découvrez MazadLink, la startup qui connecte entreprises et acheteurs pour valoriser les surplus industriels via une marketplace B2B.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "LMS INVENTION",
+    "text": "Découvrez LMS INVENTION, la startup marocaine qui guide les entreprises vers l'Industrie 4.0 grâce à des solutions technologiques innovantes.",
+    "entities": [
+      [
+        10,
+        23,
+        "ORG"
+      ],
+      [
+        36,
+        45,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Yonotify",
+    "text": "Découvrez Yonotify, la plateforme marocaine de notifications personnalisées qui vous tient informé des offres et événements.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        34,
+        43,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Agrilogy",
+    "text": "Agrogo, solutions IA et IoT pour une agriculture intelligente au Maroc. Optimisez l'irrigation, la fertilisation et la santé des cultures...",
+    "entities": [
+      [
+        18,
+        20,
+        "TECH"
+      ],
+      [
+        24,
+        27,
+        "TECH"
+      ],
+      [
+        65,
+        70,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Annarabic",
+    "text": "Découvrez Annarabic, la startup qui transforme la voix en texte en arabe dialectal grâce à des technologies de reconnaissance vocale.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "DBS Group",
+    "text": "Découvrez DBS Group, expert en transport international, avec une app innovante pour simplifier et optimiser vos envois de marchandises.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Craftify",
+    "text": "Découvrez Craftify, startup marocaine proposant des ateliers d'artisanat immersifs pour explorer et préserver le patrimoine culturel.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        28,
+        37,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Gudcy",
+    "text": "Découvrez Gudcy, l’imprimerie en ligne au Maroc qui donne vie à vos idées grâce à des produits personnalisés et un service fiable.",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ],
+      [
+        42,
+        47,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Wasta",
+    "text": "Découvrez Wasta, la plateforme qui accélère votre apprentissage de l'anglais grâce à des jeux interactifs et un apprentissage entre pairs.​",
+    "entities": [
+      [
+        10,
+        15,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Livremoi.ma",
+    "text": "Découvrez Livremoi.ma, la 1ère librairie en ligne du Maroc avec un large choix de livres francophones, anglophones et numériques.",
+    "entities": [
+      [
+        10,
+        21,
+        "ORG"
+      ],
+      [
+        53,
+        58,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Optinov",
+    "text": "Découvrez Optinov : solutions antivol de gasoil innovantes, 100% marocaines, pour camions et engins BTP, avec une expansion internationale.",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        65,
+        75,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "NETpeas",
+    "text": "Découvrez NETpeas et COREvidence™ : service de gestion des vulnérabilités cloud avec moteurs multiples, flexibilité et livrables clairs.",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        74,
+        79,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "Ma-navette.com",
+    "text": "Découvrez cette entreprise leader en transport et mobilité au Maroc, spécialisée dans le transport d’entreprise et les services VTC.",
+    "entities": [
+      [
+        62,
+        67,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "RYM GAMES",
+    "text": "Découvrez RYM GAMES, studio marocain : *The Dark Occult*, un jeu d'horreur paranormal offrant une aventure interactive unique.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        28,
+        36,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "OnePay",
+    "text": "Découvrez OnePay, une Fintech innovante qui révolutionne les paiements au Maroc avec des solutions numériques pratiques et accessibles.",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        22,
+        29,
+        "SECTEUR_MENTION"
+      ],
+      [
+        74,
+        79,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Logidoo",
+    "text": "Découvrez Logidoo, la plateforme digitale qui connecte les marchés africains avec une logistique intelligente, rapide, fiable et abordable.",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        67,
+        75,
+        "LIEU"
+      ],
+      [
+        112,
+        115,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "CleanMob",
+    "text": "Découvrez CleanMob, la startup qui révolutionne la télématique sans boîtier pour optimiser la gestion des flottes automobiles.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Kaiotech",
+    "text": "Découvrez Kaiotech : un chauffe-eau solaire marocain, écologique, performant et accessible pour un avenir énergétique durable.",
+    "entities": [
+      [
+        10,
+        18,
+        "ORG"
+      ],
+      [
+        44,
+        52,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "ReBean",
+    "text": "Découvrez ReBean : du marc de café recyclé en charbon écolo pour réduire les émissions et préserver nos forêts.",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "ALGUNO",
+    "text": "Découvrez ALGUNO, premier fertilisant bio marocain à base d’algues, pour une agriculture plus verte et des sols plus fertiles.",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ],
+      [
+        42,
+        50,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "Geteam",
+    "text": "Découvrez geteam, la plateforme AI qui réinvente le recrutement tech et la gestion des talents internes pour une croissance durable.",
+    "entities": [
+      [
+        10,
+        16,
+        "ORG"
+      ]
+    ]
+  },
+  {
+    "nom": "Felis Merchandising",
+    "text": "Découvrez Felis Merchandising, la plateforme SaaS qui optimise le merchandising grâce à l’IA avec suivi en temps réel.",
+    "entities": [
+      [
+        10,
+        29,
+        "ORG"
+      ],
+      [
+        45,
+        49,
+        "TECH"
+      ],
+      [
+        90,
+        92,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "AccelCity",
+    "text": "Découvrez AccelCity, la startup qui repense la mobilité urbaine et le stationnement grâce à l’IA, l’IoT et la data.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        94,
+        96,
+        "TECH"
+      ],
+      [
+        100,
+        103,
+        "TECH"
+      ]
+    ]
+  },
+  {
+    "nom": "DIGI FIRM",
+    "text": "Découvrez DIGI FIRM, société marocaine d’ingénierie informatique spécialisée dans le conseil, le développement de solutions sur mesure.",
+    "entities": [
+      [
+        10,
+        19,
+        "ORG"
+      ],
+      [
+        29,
+        38,
+        "LIEU"
+      ]
+    ]
+  },
+  {
+    "nom": "FMCG.ma",
+    "text": "Découvrez FMCG.ma, la startup marocaine qui optimise la vente au détail grâce à l’IA, en soutenant les commerçants de proximité.",
+    "entities": [
+      [
+        10,
+        17,
+        "ORG"
+      ],
+      [
+        30,
+        39,
+        "LIEU"
+      ],
+      [
+        82,
+        84,
+        "TECH"
+      ]
+    ]
+  }
+]

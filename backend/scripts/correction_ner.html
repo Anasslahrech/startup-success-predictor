@@ -1,0 +1,238 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Correction des annotations NER</title>
+<style>
+  :root {
+    --org: #fde68a; --org-text: #78350f;
+    --secteur: #bfdbfe; --secteur-text: #1e3a8a;
+    --tech: #bbf7d0; --tech-text: #14532d;
+    --lieu: #fbcfe8; --lieu-text: #831843;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    max-width: 920px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+    line-height: 1.7;
+    color: #1f2937;
+  }
+  h1 { font-size: 20px; font-weight: 600; }
+  .toolbar {
+    position: sticky; top: 0; background: #fff;
+    padding: 1rem 0; border-bottom: 2px solid #e5e7eb; z-index: 10;
+    display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+  }
+  .toolbar input[type=file] { font-size: 13px; }
+  .label-btn {
+    padding: 6px 14px; border-radius: 6px; border: 2px solid transparent;
+    cursor: pointer; font-size: 13px; font-weight: 600;
+  }
+  .label-btn[data-label=ORG] { background: var(--org); color: var(--org-text); }
+  .label-btn[data-label=SECTEUR_MENTION] { background: var(--secteur); color: var(--secteur-text); }
+  .label-btn[data-label=TECH] { background: var(--tech); color: var(--tech-text); }
+  .label-btn[data-label=LIEU] { background: var(--lieu); color: var(--lieu-text); }
+  .label-btn.active { border-color: #1f2937; }
+  #export-btn, #progress {
+    margin-left: auto; padding: 8px 16px; border-radius: 6px;
+    background: #1f2937; color: white; border: none; cursor: pointer; font-size: 13px;
+  }
+  #progress { background: #f3f4f6; color: #374151; cursor: default; }
+  .item {
+    margin: 1.2rem 0; padding: 1rem; border: 1px solid #e5e7eb; border-radius: 8px;
+  }
+  .item.done { border-color: #86efac; background: #f0fdf4; }
+  .item-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 0.5rem;
+  }
+  .nom { font-weight: 600; font-size: 13px; color: #6b7280; }
+  .mark-done {
+    font-size: 12px; padding: 3px 10px; border-radius: 12px; border: 1px solid #d1d5db;
+    background: white; cursor: pointer;
+  }
+  .item.done .mark-done { background: #22c55e; color: white; border-color: #22c55e; }
+  .text { font-size: 15px; user-select: text; cursor: text; }
+  mark {
+    padding: 1px 3px; border-radius: 3px; cursor: pointer; font-weight: 500;
+    border-bottom: 2px dashed transparent;
+  }
+  mark[data-label=ORG] { background: var(--org); color: var(--org-text); }
+  mark[data-label=SECTEUR_MENTION] { background: var(--secteur); color: var(--secteur-text); }
+  mark[data-label=TECH] { background: var(--tech); color: var(--tech-text); }
+  mark[data-label=LIEU] { background: var(--lieu); color: var(--lieu-text); }
+  mark:hover { border-bottom-color: #ef4444; }
+  .hint { font-size: 12px; color: #9ca3af; margin-top: 4px; }
+  #empty-state { text-align: center; padding: 3rem 1rem; color: #6b7280; }
+</style>
+</head>
+<body>
+
+<h1>Correction des annotations NER</h1>
+<p class="hint">
+  1. Charge <code>ner_preannotations.json</code>.
+  2. Pour <strong>ajouter</strong> une entité : sélectionne du texte avec la souris, puis clique le label voulu dans la barre du haut.
+  3. Pour <strong>supprimer</strong> une entité existante : clique dessus.
+  4. Coche "Validé" sur chaque carte une fois relue, puis clique "Exporter" pour télécharger le JSON corrigé.
+</p>
+
+<div class="toolbar">
+  <input type="file" id="file-input" accept=".json">
+  <button class="label-btn" data-label="ORG">ORG</button>
+  <button class="label-btn" data-label="SECTEUR_MENTION">SECTEUR_MENTION</button>
+  <button class="label-btn" data-label="TECH">TECH</button>
+  <button class="label-btn" data-label="LIEU">LIEU</button>
+  <span id="progress">0 / 0 validés</span>
+  <button id="export-btn">Exporter le JSON corrigé</button>
+</div>
+
+<div id="list">
+  <div id="empty-state">Charge ner_preannotations.json pour commencer.</div>
+</div>
+
+<script>
+let data = [];
+let activeLabel = null;
+
+const listEl = document.getElementById('list');
+const progressEl = document.getElementById('progress');
+const fileInput = document.getElementById('file-input');
+
+document.querySelectorAll('.label-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.label-btn').forEach(b => b.classList.remove('active'));
+    if (activeLabel === btn.dataset.label) {
+      activeLabel = null;
+    } else {
+      activeLabel = btn.dataset.label;
+      btn.classList.add('active');
+    }
+  });
+});
+
+fileInput.addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const text = await file.text();
+  data = JSON.parse(text);
+  data.forEach(item => { if (item.done === undefined) item.done = false; });
+  render();
+});
+
+function updateProgress() {
+  const done = data.filter(d => d.done).length;
+  progressEl.textContent = `${done} / ${data.length} validés`;
+}
+
+function render() {
+  listEl.innerHTML = '';
+  if (data.length === 0) {
+    listEl.innerHTML = '<div id="empty-state">Aucune donnée chargée.</div>';
+    return;
+  }
+  data.forEach((item, idx) => {
+    const card = document.createElement('div');
+    card.className = 'item' + (item.done ? ' done' : '');
+    card.dataset.idx = idx;
+
+    const header = document.createElement('div');
+    header.className = 'item-header';
+    const nom = document.createElement('span');
+    nom.className = 'nom';
+    nom.textContent = item.nom;
+    const doneBtn = document.createElement('button');
+    doneBtn.className = 'mark-done';
+    doneBtn.textContent = item.done ? '\u2713 Valid\u00e9' : 'Marquer valid\u00e9';
+    doneBtn.addEventListener('click', () => {
+      item.done = !item.done;
+      render();
+      updateProgress();
+    });
+    header.appendChild(nom);
+    header.appendChild(doneBtn);
+
+    const textDiv = document.createElement('div');
+    textDiv.className = 'text';
+    textDiv.dataset.idx = idx;
+    renderText(textDiv, item);
+
+    textDiv.addEventListener('mouseup', () => handleSelection(idx, textDiv));
+
+    card.appendChild(header);
+    card.appendChild(textDiv);
+    listEl.appendChild(card);
+  });
+  updateProgress();
+}
+
+function renderText(container, item) {
+  const text = item.text;
+  const spans = [...item.entities].sort((a, b) => a[0] - b[0]);
+  container.innerHTML = '';
+  let cursor = 0;
+  spans.forEach(([start, end, label], entIdx) => {
+    if (start > cursor) {
+      container.appendChild(document.createTextNode(text.slice(cursor, start)));
+    }
+    const mark = document.createElement('mark');
+    mark.dataset.label = label;
+    mark.dataset.entIdx = entIdx;
+    mark.title = label + ' \u2014 clique pour supprimer';
+    mark.textContent = text.slice(start, end);
+    mark.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const itemIdx = parseInt(container.dataset.idx);
+      data[itemIdx].entities = data[itemIdx].entities.filter(
+        ([s, en, l]) => !(s === start && en === end && l === label)
+      );
+      render();
+    });
+    container.appendChild(mark);
+    cursor = end;
+  });
+  if (cursor < text.length) {
+    container.appendChild(document.createTextNode(text.slice(cursor)));
+  }
+}
+
+function handleSelection(idx, container) {
+  if (!activeLabel) return;
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || sel.rangeCount === 0) return;
+
+  const range = sel.getRangeAt(0);
+  if (!container.contains(range.commonAncestorContainer)) return;
+
+  const fullText = data[idx].text;
+  const preRange = document.createRange();
+  preRange.selectNodeContents(container);
+  preRange.setEnd(range.startContainer, range.startOffset);
+  const start = preRange.toString().length;
+  const selectedText = sel.toString();
+  const end = start + selectedText.length;
+
+  if (selectedText.trim().length === 0) { sel.removeAllRanges(); return; }
+
+  data[idx].entities.push([start, end, activeLabel]);
+  sel.removeAllRanges();
+  render();
+}
+
+document.getElementById('export-btn').addEventListener('click', () => {
+  const exportData = data.map(({ nom, text, entities }) => ({ nom, text, entities }));
+  const blob = new Blob([JSON.stringify(exportData, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'ner_annotations_corrigees.json';
+  a.click();
+  URL.revokeObjectURL(url);
+});
+</script>
+
+</body>
+</html>
